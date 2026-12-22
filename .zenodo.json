@@ -1,0 +1,33 @@
+{
+  "title": "Spatial convergence in the quality of public services across 203 European regions (2010–2021) — MATLAB replication package",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Melchor-Ferrer, Elías",
+      "affiliation": "Universidad de Granada"
+    }
+  ],
+  "description": "Replication code, study-specific spatial weights, regional crosswalk, variable dictionary and aggregate estimates for Tables 1–5 of Barcena-Martín, Melchor-Ferrer and Pérez-Moreno (2025), Spatial convergence in the quality of public services: evidence from European regions, https://doi.org/10.1007/s12076-025-00406-1. The workflow reconstructs the panel from user-supplied regional EQI and Eurostat extracts. It compares spatial dependence and convergence in two groups of 105 and 98 regions. Tested in MATLAB R2024b with 100 repetitions per group. Original scripts are MIT licensed. Documentation, study-specific weights, crosswalk and original aggregate results are CC BY 4.0. Source data and third-party routines are excluded and subject to their own terms.",
+  "keywords": [
+    "Spatial econometrics",
+    "Public services",
+    "Regional convergence",
+    "Economic geography",
+    "European Union",
+    "European Quality of Government Index",
+    "Panel data",
+    "MATLAB",
+    "Spatial weights",
+    "Regional disparities"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.1007/s12076-025-00406-1",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}
